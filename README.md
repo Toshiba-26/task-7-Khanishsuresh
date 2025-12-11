@@ -1,4 +1,4 @@
-# Task-7-Khanishsuresh
+# Task-7 -- Khanishsuresh
 
 ## Task 7:
 
